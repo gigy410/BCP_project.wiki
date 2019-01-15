@@ -11,12 +11,15 @@ Request:
 <code>exchange?=kraken
 </code><br>
 
-Answer: <code style="color:green">{"success":true,"crypto":"BTC","n_exchange":1,"exchange":[{"0":{"nome":"kraken","valore":3202.2}}]}</code>
+Answer: <br>
+<code>
+{"success":true,"crypto":"BTC","n_exchange":1,"exchange":[{"0":{"nome":"kraken","valore":3202.2}}]}
+</code>
 
 <h1>API - GET MULTIPLE MARKET</h1>
 Request: <code>exchange?=kraken,coinbase,bitfinex,bitstamp</code><br>
 Answer:
-<code style="background-color:green">
+<code>
 {"success":true,"crypto":"BTC","n_exchange":4,"exchange":[{"0":{"nome":"kraken","valore":3202.6}},{"1":{"nome":"bitstamp","valore":3206.51}},{"2":{"nome":"coinbase","valore":3208.1}},{"3":{"nome":"bitfinex","valore":3273.8}}]}
 </code>
 
