@@ -8,6 +8,6 @@
 
 <h1>API - GET SINGLE MARKET</h1>
 Request: <code>exchange?=kraken</code><br>
-Answer: <code style="color:green">/API/?exchange=kraken</code>
+Answer: <code style="color:green">{"success":true,"crypto":"BTC","n_exchange":1,"exchange":[{"0":{"nome":"kraken","valore":3202.2}}]}</code>
 
 
