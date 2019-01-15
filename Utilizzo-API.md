@@ -7,7 +7,7 @@
 </ul>
 
 <h1>API - GET SINGLE MARKET</h1>
-Request: <code>exchange?=kraken</code>
-Answer: ![#c5f015] <code>/API/?exchange=kraken</code> `#c5f015`
+Request: <code>exchange?=kraken</code><br>
+Answer: <code style="color:green">/API/?exchange=kraken</code>
 
 
