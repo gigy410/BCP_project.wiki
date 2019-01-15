@@ -5,3 +5,9 @@
 <li>bitstamp - <a href="https://www.bitstamp.net/">https://www.bitstamp.net</a></li>
 <li>coinbase - <a href="https://www.coinbase.com/">https://www.coinbase.com</a></li>
 </ul>
+
+<h1>API - GET SINGLE MARKET</h1>
+Request: <code>exchange?=kraken</code>
+Answer: ![#c5f015] <code>/API/?exchange=kraken</code> `#c5f015`
+
+
