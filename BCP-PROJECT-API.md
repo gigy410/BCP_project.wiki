@@ -8,7 +8,7 @@
 
 <h1>API - GET SINGLE MARKET</h1>
 Request:
-<code>API/exchange?=kraken
+<code>API/?exchange=kraken
 </code><br>
 
 Answer: <br>
@@ -17,14 +17,14 @@ Answer: <br>
 </code>
 
 <h1>API - GET MULTIPLE MARKET</h1>
-Request: <code>API/exchange?=kraken,coinbase,bitfinex,bitstamp</code><br>
+Request: <code>API/?exchange=kraken,coinbase,bitfinex,bitstamp</code><br>
 Answer:
 <code>
 {"success":true,"crypto":"BTC","n_exchange":4,"exchange":[{"0":{"nome":"kraken","valore":3202.6}},{"1":{"nome":"bitstamp","valore":3206.51}},{"2":{"nome":"coinbase","valore":3208.1}},{"3":{"nome":"bitfinex","valore":3273.8}}]}
 </code>
 
 <h1>API - CHANGE CRYPTO ASSET</h1>
-Request: <code>API/exchange?=kraken,coinbase&crypto=ETH</code><br>
+Request: <code>API/?exchange=kraken,coinbase&crypto=ETH</code><br>
 Answer:
 <code>
 {"success":true,"crypto":"ETH","n_exchange":2,"exchange":[{"0":{"nome":"kraken","valore":110.99}},{"1":{"nome":"coinbase","valore":111.11}}]}
